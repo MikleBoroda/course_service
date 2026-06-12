@@ -12,7 +12,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: ${{github.repository_owner}}/course_service
+  IMAGE_NAME: mikleboroda/course_service
   SERVICE_DIR: course_service
   DEPLOY_PATH: /opt/course_service
 
