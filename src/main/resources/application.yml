@@ -3,3 +3,4 @@ spring:
     name: course_service
   liquibase:
     enabled: false
+#sdsd
