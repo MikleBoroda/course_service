@@ -5,8 +5,8 @@ on:
     branches:
       - master
     paths:
-      - 'course-service'
-      - 'docker-compose.yaml'
+      - 'course_service'
+      - 'docker-compose.yml'
       - '.github/workflows/course_service_workflow.yml'
   workflow_dispatch:
 
