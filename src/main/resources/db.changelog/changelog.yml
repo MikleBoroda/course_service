@@ -1,0 +1,18 @@
+databaseChangeLog:
+  - changeSet:
+      id: 15_06_26_v1_create_table_lesson.sql
+      author: Mikle
+      sqlFile:
+        path: dbscripts/15_06_26_v1_create_table_lesson.sql
+        relativeToChangelogFile: true
+        splitStatements: true
+        endDelimiter: ;
+
+  - changeSet:
+      id: 15_06_26_v1_create_table_course.sql
+      author: Mikle
+      sqlFile:
+        path: dbscripts/15_06_26_v1_create_table_course.sql
+        relativeToChangelogFile: true
+        splitStatements: true
+        endDelimiter: ;
